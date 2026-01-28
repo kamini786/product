@@ -3,7 +3,7 @@ import {BannerTop} from "../components/Banner";
 import "./home.css";
 
 
-/* ---------------- MOCK API ---------------- */
+/* ---------------- MOCK API --------------------------------------------------------- */
 function fetchProductsMock() {
   return new Promise((resolve, reject) => {
     const delay = 800 + Math.random() * 1500;
