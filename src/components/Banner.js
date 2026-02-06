@@ -10,6 +10,8 @@ export const BannerTop = () => {
           Shop by top brands, best prices
         </p>
 
+
+
         {/* <div className="banner-actions">
           <button className="btn-primary">Shop Now</button>
           <button className="btn-outline">View Categories</button>
